@@ -34,7 +34,7 @@ The selected framework may still require a database.
 
 ## Framework and targeting selection
 
-Set `Config.Framework` to `qb` (default), `qbox`, `ox`, or `esx`. Set `Config.Target` to `ox_target` (default), `qb-target`, `qtarget`, or `native`. Start the selected resources before Hex-Library. ESX requires character-specific identifiers for multicharacter ownership. QBCore and Qbox retain unprefixed citizen IDs; ox and ESX use namespaced IDs. Switching frameworks does not migrate ownership automatically. The compatibility adapters are new and require live testing on each framework; the original release was tested by the author.
+Set `Config.Framework` to `qb` (default), `qbox`, `ox`, or `esx`. Set `Config.Target` to `ox_target` (default), `qb-target`, `qtarget`, or `native`. Start the selected resources before Hex-Library. ESX requires character-specific identifiers for multicharacter ownership. QBCore and Qbox retain unprefixed citizen IDs; ox and ESX use namespaced IDs. Switching frameworks does not migrate ownership automatically. 
 
 ## Installation
 
